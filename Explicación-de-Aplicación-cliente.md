@@ -13,7 +13,7 @@ El funcionamiento principal de esta aplicación es la interacción con el usuari
 
 - Consultar tu información y estadísticas como boxeador/a. (Imagen de avatar, Nombre, Peso, Categoría, País, Combates realizados, Combates ganados, Porcentaje de combates ganados, Combates ganados por knockout y su porcentaje, Combates ganados por puntos y su porcentaje, Combates perdidos, Competiciones ganadas, Golpes lanzados en total, Golpes conectados en total, Porcentaje de golpes no conectados y total de puntos acumulados).
 
-- Seleccionar competición para la que deseas participar en un combate, (Para participar en esa competición debes apuntarte con anterioridad) o en su defecto seleccionar partida rapida.
+- Seleccionar competición para la que deseas participar en un combate, (Para participar en esa competición debes apuntarte con anterioridad) o en su defecto seleccionar partida rápida.
 
 
 
